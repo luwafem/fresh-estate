@@ -131,21 +131,15 @@ const UltraHomePage = () => {
                 transition={{ delay: index * 0.1 }}
                 className="group"
               >
-                <div className="bg-black/50 backdrop-blur-xl border border-white/10 rounded-xl p-8 hover:border-amber-500/50 hover:bg-black/70 transition-all duration-500 h-full">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className={`p-3 rounded-lg bg-gradient-to-br ${index === 0 ? 'from-amber-500/20 to-amber-500/5' : index === 1 ? 'from-blue-500/20 to-blue-500/5' : index === 2 ? 'from-emerald-500/20 to-emerald-500/5' : 'from-purple-500/20 to-purple-500/5'}`}>
-                      <div className={`${index === 0 ? 'text-amber-400' : index === 1 ? 'text-blue-400' : index === 2 ? 'text-emerald-400' : 'text-purple-400'}`}>
-                        {achievement.icon}
-                      </div>
-                    </div>
-                    <Sparkles className="w-5 h-5 text-white/20 group-hover:text-amber-400/50 transition-colors" />
+                <div className="flex items-center justify-between mb-6">
+                   
                   </div>
                   
                   <div className="text-4xl font-light text-white mb-2">{achievement.value}</div>
                   <div className="text-white/70 text-sm font-light">{achievement.label}</div>
                   
                   <div className="h-px w-full bg-white/10 mt-6 group-hover:bg-amber-500/30 transition-colors" />
-                </div>
+                
               </motion.div>
             ))}
           </div>
@@ -198,12 +192,7 @@ const UltraHomePage = () => {
                 className="group"
               >
                 <div className="bg-black/50 backdrop-blur-xl border border-white/10 rounded-xl p-8 hover:border-amber-500/50 hover:bg-black/70 transition-all duration-500 h-full">
-                  <div className="flex items-start justify-between mb-6">
-                    <div className={`p-4 rounded-xl bg-gradient-to-br ${service.gradient}`}>
-                      {service.icon}
-                    </div>
-                    <ChevronRight className="w-5 h-5 text-white/30 group-hover:text-amber-400 group-hover:translate-x-2 transition-all" />
-                  </div>
+                  
                   
                   <h3 className="text-2xl font-light text-white mb-4">{service.title}</h3>
                   <p className="text-white/60 text-sm mb-6 font-light leading-relaxed">
@@ -239,7 +228,7 @@ const UltraHomePage = () => {
           >
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
               <div className="lg:col-span-1">
-                <h3 className="text-2xl font-light text-white mb-4">Why Choose Elite Homes</h3>
+                <h3 className="text-2xl font-light text-white mb-4">Why Choose Benson Properties</h3>
                 <p className="text-white/60 text-sm font-light">
                   Experience the difference of working with Nigeria's premier luxury real estate partner.
                 </p>
@@ -253,9 +242,6 @@ const UltraHomePage = () => {
                       className="group p-4 rounded-xl border border-white/10 hover:border-amber-500/30 hover:bg-white/5 transition-all duration-300"
                     >
                       <div className="flex items-center gap-3 mb-3">
-                        <div className="p-2 rounded-lg bg-gradient-to-br from-amber-500/20 to-amber-500/5">
-                          <div className="text-amber-400">{benefit.icon}</div>
-                        </div>
                         <span className="text-white text-sm font-light">{benefit.text}</span>
                       </div>
                       <p className="text-white/50 text-xs font-light">{benefit.description}</p>
@@ -267,9 +253,6 @@ const UltraHomePage = () => {
             
             <div className="flex flex-col lg:flex-row items-center justify-between gap-6 pt-8 border-t border-white/10">
               <div className="flex items-center gap-4">
-                <div className="p-3 rounded-xl bg-gradient-to-br from-amber-500/20 to-amber-500/5">
-                  <Crown className="w-6 h-6 text-amber-400" />
-                </div>
                 <div>
                   <div className="text-white text-sm font-light">Ready to experience premium service?</div>
                   <div className="text-white/50 text-xs">Schedule your private consultation</div>
@@ -332,9 +315,6 @@ const UltraHomePage = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
               <div className="group p-6 bg-black/50 backdrop-blur-xl border border-white/10 rounded-xl hover:border-amber-500/50 transition-all">
                 <div className="flex flex-col items-center text-center">
-                  <div className="p-4 rounded-xl bg-gradient-to-br from-amber-500/20 to-amber-500/5 mb-4">
-                    <Phone className="w-8 h-8 text-amber-400" />
-                  </div>
                   <h4 className="text-white text-lg font-light mb-2">Call Us</h4>
                   <p className="text-white/50 text-sm mb-4 font-light">
                     Speak directly with our luxury property specialists
@@ -345,9 +325,6 @@ const UltraHomePage = () => {
               
               <div className="group p-6 bg-black/50 backdrop-blur-xl border border-white/10 rounded-xl hover:border-amber-500/50 transition-all">
                 <div className="flex flex-col items-center text-center">
-                  <div className="p-4 rounded-xl bg-gradient-to-br from-blue-500/20 to-blue-500/5 mb-4">
-                    <MessageCircle className="w-8 h-8 text-blue-400" />
-                  </div>
                   <h4 className="text-white text-lg font-light mb-2">Message Us</h4>
                   <p className="text-white/50 text-sm mb-4 font-light">
                     Get instant responses via WhatsApp or email
@@ -358,9 +335,6 @@ const UltraHomePage = () => {
               
               <div className="group p-6 bg-black/50 backdrop-blur-xl border border-white/10 rounded-xl hover:border-amber-500/50 transition-all">
                 <div className="flex flex-col items-center text-center">
-                  <div className="p-4 rounded-xl bg-gradient-to-br from-emerald-500/20 to-emerald-500/5 mb-4">
-                    <MapPin className="w-8 h-8 text-emerald-400" />
-                  </div>
                   <h4 className="text-white text-lg font-light mb-2">Visit Us</h4>
                   <p className="text-white/50 text-sm mb-4 font-light">
                     Schedule an in-person consultation at our office
@@ -389,24 +363,6 @@ const UltraHomePage = () => {
             </div>
 
             {/* Trust Indicators */}
-            <div className="mt-16 pt-12 border-t border-white/10">
-              <div className="flex flex-wrap justify-center items-center gap-8 text-white/50 text-xs uppercase tracking-wider">
-                <div className="flex items-center gap-2">
-                  <Shield className="w-4 h-4 text-amber-400" />
-                  <span className="font-light">Verified Luxury Properties</span>
-                </div>
-                <div className="h-4 w-px bg-white/20" />
-                <div className="flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-amber-400" />
-                  <span className="font-light">Premium Locations Only</span>
-                </div>
-                <div className="h-4 w-px bg-white/20" />
-                <div className="flex items-center gap-2">
-                  <Users className="w-4 h-4 text-amber-400" />
-                  <span className="font-light">Dedicated Concierge</span>
-                </div>
-              </div>
-            </div>
           </motion.div>
         </div>
 

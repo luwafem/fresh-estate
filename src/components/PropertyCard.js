@@ -96,37 +96,8 @@ const UltraPropertyCard = ({ property }) => {
           ))}
         </div>
 
-        {/* Action Buttons */}
-        <div className="absolute top-4 right-4 flex items-center gap-2">
-          <button
-            onClick={() => setIsSaved(!isSaved)}
-            className={`p-2.5 backdrop-blur-sm border transition-all duration-300 ${
-              isSaved
-                ? 'bg-amber-500/20 border-amber-500/50 text-amber-400'
-                : 'bg-black/30 border-white/20 text-white/70 hover:bg-black/50 hover:border-amber-500/50 hover:text-amber-400'
-            }`}
-          >
-            <Heart className={`w-5 h-5 ${isSaved ? 'fill-current' : ''}`} />
-          </button>
-          <button className="p-2.5 backdrop-blur-sm bg-black/30 border border-white/20 text-white/70 hover:bg-black/50 hover:border-amber-500/50 hover:text-amber-400 transition-all duration-300">
-            <Share2 className="w-5 h-5" />
-          </button>
-          <button className="p-2.5 backdrop-blur-sm bg-black/30 border border-white/20 text-white/70 hover:bg-black/50 hover:border-amber-500/50 hover:text-amber-400 transition-all duration-300">
-            <Maximize2 className="w-5 h-5" />
-          </button>
-        </div>
 
         {/* Quick View Overlay */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: isHovered ? 1 : 0 }}
-          className="absolute inset-0 bg-black/60 flex items-center justify-center"
-        >
-          <div className="text-center">
-            <ZoomIn className="w-12 h-12 text-white/80 mx-auto mb-4" />
-            <span className="text-white text-sm font-light tracking-wider">QUICK VIEW</span>
-          </div>
-        </motion.div>
       </div>
 
       {/* Property Details */}

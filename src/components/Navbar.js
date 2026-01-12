@@ -31,25 +31,7 @@ const UltraNavbar = () => {
         { label: 'Penthouses', count: 18 },
         { label: 'Waterfront Estates', count: 12 },
         { label: 'Gated Communities', count: 8 },
-        { label: 'Private Islands', count: 3, exclusive: true }
-      ]
-    },
-    {
-      label: 'Shortlets',
-      dropdown: [
-        { label: 'Executive Apartments', count: 45 },
-        { label: 'Beach Houses', count: 22 },
-        { label: 'Mountain Retreats', count: 15 },
-        { label: 'City Lofts', count: 38 }
-      ]
-    },
-    {
-      label: 'Services',
-      dropdown: [
-        { label: 'Property Management' },
-        { label: 'Investment Advisory' },
-        { label: 'Legal Services' },
-        { label: 'Concierge' }
+        { label: 'Private Islands', count: 3, exclusive: false }
       ]
     },
     { label: 'About' },
@@ -65,16 +47,8 @@ const UltraNavbar = () => {
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <div className="flex items-center gap-3">
-              <div className="relative">
-                <div className="w-10 h-10 bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center">
-                  <Crown className="w-6 h-6 text-black" />
-                </div>
-                <div className="absolute -top-1 -right-1">
-                  <Sparkles className="w-3 h-3 text-amber-300" />
-                </div>
-              </div>
               <div>
-                <div className="text-white text-lg font-light tracking-wider">ELITE HOMES</div>
+                <div className="text-white text-lg font-light tracking-wider">Benson Properties</div>
                 <div className="text-white/50 text-[10px] uppercase tracking-[0.3em]">NIGERIA</div>
               </div>
             </div>
@@ -219,7 +193,7 @@ const UltraNavbar = () => {
       {/* Floating Contact Button */}
       <button className="fixed bottom-8 right-8 z-40 group">
         <div className="flex items-center gap-3 px-4 py-2 mb-14 bg-gradient-to-r from-amber-500 to-amber-600 text-black font-semibold hover:shadow-xl hover:shadow-amber-500/30 transition-all">
-          <MessageCircle className="w-5 h-5" />
+         
           <span>Call Us</span>
         </div>
       </button>

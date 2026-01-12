@@ -90,12 +90,9 @@ const UltraFooter = () => {
           <div className="lg:col-span-4">
             <div className="mb-8">
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-12 h-12 bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center">
-                  <span className="text-black text-xl font-bold">EH</span>
-                </div>
                 <div>
-                  <div className="text-white text-2xl font-light tracking-wider">ELITE HOMES</div>
-                  <div className="text-white/50 text-xs uppercase tracking-[0.3em]">LUXURY REAL ESTATE</div>
+                  <div className="text-white text-2xl font-light tracking-wider">Benson Properties</div>
+                  <div className="text-white/50 text-xs uppercase tracking-[0.3em]">NIGERIA</div>
                 </div>
               </div>
               
@@ -161,9 +158,6 @@ const UltraFooter = () => {
                         >
                           <ChevronRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                           {link.label}
-                          {link.exclusive && (
-                            <span className="text-xs text-amber-400 ml-2">Exclusive</span>
-                          )}
                         </a>
                       </li>
                     ))}
@@ -175,23 +169,6 @@ const UltraFooter = () => {
         </div>
 
         {/* Certifications */}
-        <div className="border-t border-white/10 pt-8 mb-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {certifications.map((cert, index) => (
-              <div 
-                key={cert.name}
-                className="flex items-center gap-3 p-4 border border-white/10 hover:border-amber-500/30 transition-all group"
-              >
-                <div className="text-amber-400 group-hover:scale-110 transition-transform">
-                  {cert.icon}
-                </div>
-                <div>
-                  <div className="text-white text-sm font-light">{cert.name}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
 
         {/* Newsletter */}
         <div className="bg-gradient-to-r from-white/5 to-transparent border border-white/10 p-8 mb-8">
@@ -226,7 +203,7 @@ const UltraFooter = () => {
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="text-center md:text-left">
               <div className="text-white/50 text-sm mb-1">
-                © {currentYear} Elite Homes. All rights reserved.
+                © {currentYear} Benson Properties. All rights reserved.
               </div>
               <div className="text-white/30 text-xs">
                 Luxury real estate services across Nigeria

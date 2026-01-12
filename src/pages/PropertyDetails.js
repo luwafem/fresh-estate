@@ -143,7 +143,7 @@ const UltraPropertyDetails = () => {
           </Link>
           
           <div className="flex items-center gap-2 text-xs text-white/50 font-light">
-            <Link to="/" className="hover:text-white transition-colors">Elite Homes</Link>
+            <Link to="/" className="hover:text-white transition-colors">Benson Properties</Link>
             <ChevronRight className="w-3 h-3" />
             <Link to="/" className="hover:text-white transition-colors">Properties</Link>
             <ChevronRight className="w-3 h-3" />
