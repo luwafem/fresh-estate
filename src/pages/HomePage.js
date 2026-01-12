@@ -76,7 +76,7 @@ const UltraHomePage = () => {
   ];
 
   return (
-    <>
+    <div className="bg-black"> {/* Main container with black background */}
       <UltraHero />
 
       {/* Achievements Section */}
@@ -157,9 +157,6 @@ const UltraHomePage = () => {
 
       {/* Services Section */}
       <section className="relative bg-black py-24 overflow-hidden">
-        {/* Gradient Background */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black via-black to-blue-900/10" />
-
         <div className="relative z-10 max-w-7xl mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 40 }}
@@ -292,8 +289,17 @@ const UltraHomePage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="relative bg-gradient-to-br from-black via-blue-900/20 to-amber-900/10 py-24 overflow-hidden">
+      <section className="relative bg-black py-24 overflow-hidden">
         {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-5">
+          <div 
+            className="absolute inset-0"
+            style={{
+              backgroundImage: `url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M50 50c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10-10-4.477-10-10zm0 50c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10-10-4.477-10-10zm0-50c0-5.523-4.477-10-10-10s-10 4.477-10 10 4.477 10 10 10 10-4.477 10-10zm0-50c0-5.523-4.477-10-10-10s-10 4.477-10 10 4.477 10 10 10 10-4.477 10-10zM0 50c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10-10-4.477-10-10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+              backgroundSize: '80px 80px'
+            }}
+          />
+        </div>
 
         <div className="relative z-10 max-w-6xl mx-auto px-4 text-center">
           <motion.div
@@ -408,7 +414,7 @@ const UltraHomePage = () => {
         <div className="absolute top-1/4 left-8 w-48 h-48 bg-amber-500/5 rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 right-8 w-64 h-64 bg-blue-500/5 rounded-full blur-3xl" />
       </section>
-    </>
+    </div>
   );
 };
 
