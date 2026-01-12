@@ -1,0 +1,95 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Custom CSS */
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-amber-600 to-amber-800 bg-clip-text text-transparent;
+  }
+  
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-xl border border-white/20;
+  }
+  
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gradient-to-b from-amber-500 to-amber-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gradient-to-b from-amber-600 to-amber-800;
+}
+
+/* Swiper Customization */
+.swiper-button-next,
+.swiper-button-prev {
+  @apply !w-12 !h-12 !bg-white !rounded-full !shadow-lg !text-amber-600;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  @apply !text-lg !font-bold;
+}
+
+.swiper-pagination-bullet {
+  @apply !w-3 !h-3 !bg-white/50;
+}
+
+.swiper-pagination-bullet-active {
+  @apply !bg-amber-500;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 640px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    @apply !w-10 !h-10;
+  }
+  
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    @apply !text-sm;
+  }
+}
+
+/* Selection Color */
+::selection {
+  @apply bg-amber-500/20 text-amber-900;
+}
